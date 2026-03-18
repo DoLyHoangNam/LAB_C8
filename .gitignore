@@ -1,0 +1,22 @@
+# User-specific files
+[Ee]ditor/
+*.swp
+.vs/
+
+# Build results
+Build/
+Builds/
+obj/
+bin/
+
+# Unity generated files
+Library/
+Temp/
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+
+# Uncomment if you have the problem of saving the player log file to the repository
+#*.log
